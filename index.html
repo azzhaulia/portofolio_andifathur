@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Portofolio Andi Fathurrachman Al-Faizy, S.Sos — profil dan cara menghubungi.">
+  <title>Andi Fathurrachman Al-Faizy, S.Sos — Portofolio</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (error) {
+      console.warn("Preferensi tema tidak dapat dibaca.", error);
+    }
+    document.querySelector('meta[name="theme-color"]').content =
+      document.documentElement.dataset.theme === "light" ? "#f5f7fa" : "#0b0d12";
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b0d12;
+      --surface: #11141c;
+      --surface-raised: #161a24;
+      --text: #f2f3f7;
+      --muted: #9ba2b2;
+      --line: rgba(255, 255, 255, .09);
+      --accent: #7cb4de;
+      --header-background: rgba(11, 13, 18, .82);
+      --max-width: 1120px;
+    }
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --background: #f5f7fa;
+      --surface: #ffffff;
+      --surface-raised: #eaf0f6;
+      --text: #182432;
+      --muted: #526173;
+      --line: rgba(24, 36, 50, .12);
+      --accent: #235d83;
+      --header-background: rgba(245, 247, 250, .9);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.65 "Segoe UI", Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .wrap { width: min(var(--max-width), calc(100% - 64px)); margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 20px; height: 1px; background: currentColor; content: ""; }
+    .site-header {
+      position: sticky;
+      z-index: 5;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: var(--header-background);
+      backdrop-filter: blur(16px);
+    }
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: inline-flex; align-items: center; min-height: 44px; flex-shrink: 0; font-size: 1rem; font-weight: 750; letter-spacing: -.03em; }
+    .brand span { color: var(--accent); }
+    .nav-controls { display: flex; align-items: center; gap: 16px; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0;
+      color: var(--muted);
+      font-size: .85rem;
+      font-weight: 600;
+    }
+    .nav-links a, .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+    .nav-links a {
+      justify-content: center;
+      padding: 0 16px;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-links a[aria-current="page"] {
+      color: var(--accent);
+    }
+    .footer-links a:hover { color: var(--accent); }
+    .theme-toggle {
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(124, 180, 222, .1), rgba(124, 180, 222, .02));
+      backdrop-filter: blur(12px);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .theme-toggle:hover { border-color: var(--accent); }
+    .theme-toggle svg { width: 20px; height: 20px; }
+    .theme-toggle .moon-icon, [data-theme="light"] .theme-toggle .sun-icon { display: none; }
+    [data-theme="light"] .theme-toggle .moon-icon { display: block; }
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      display: grid;
+      align-items: center;
+      min-height: 70vh;
+      min-height: 70svh;
+      padding: clamp(56px, 7vw, 88px) 0;
+      /* Photo: Melbin Jacob / Pexels, https://www.pexels.com/photo/19811583/ */
+      background:
+        radial-gradient(ellipse at 50% 35%, transparent 15%, rgba(5, 10, 17, .48) 90%),
+        linear-gradient(180deg, rgba(5, 10, 17, .42), rgba(5, 10, 17, .5) 55%, #0b0d12),
+        url("assets/dark-mountains.jpg") center 55% / cover no-repeat,
+        var(--background);
+      text-align: center;
+    }
+    .hero::after {
+      position: absolute;
+      inset: auto 15% 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(124, 180, 222, .3), transparent);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(28px, 3vw, 40px);
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 100%;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 4.25rem);
+      color: #f2f3f7;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -.055em;
+      text-wrap: balance;
+      text-shadow: 0 2px 24px rgba(0, 0, 0, .35);
+    }
+    .hero-name-last {
+      color: #7cb4de;
+      background: linear-gradient(135deg, #c0e0f6, #7cb4de);
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-name-degree {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 28px;
+      color: #c4d3e0;
+      font-size: clamp(.8rem, 1.3vw, 1rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: .3em;
+      white-space: nowrap;
+    }
+    .hero-name-degree::before, .hero-name-degree::after {
+      width: clamp(28px, 4vw, 56px);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(124, 180, 222, .65));
+      content: "";
+    }
+    .hero-name-degree::after { transform: rotate(180deg); }
+    .hero-contacts {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 0;
+      font-style: normal;
+    }
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border: 1px solid rgba(225, 233, 239, .18);
+      border-radius: 50%;
+      background: linear-gradient(145deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .02));
+      backdrop-filter: blur(10px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 6px 20px rgba(0, 0, 0, .12);
+      color: #e5e8ec;
+      transition: border-color .2s ease, background .2s ease, transform .2s ease;
+    }
+    .social-link svg { width: 20px; height: 20px; }
+    .social-link:hover { border-color: var(--accent); background: rgba(124, 180, 222, .14); transform: translateY(-2px); }
+    .section { padding: clamp(56px, 7vw, 88px) 0; border-top: 1px solid var(--line); }
+    main { --card-radius: 20px; --card-gap: 24px; }
+    :is(.gallery-item, .profile-copy, .profile-photo, .academic-card, .skills-panel, .experience-card, .education-list li, .certificate-card) { border-radius: var(--card-radius); }
+    main:where(:not(:has(> #tentang:target, > #galeri:target))) {
+      --home-glow-blue: #1b3858;
+      --home-glow-teal: #16343f;
+      background:
+        radial-gradient(ellipse at 0% 32%, var(--home-glow-blue), transparent 48%),
+        radial-gradient(ellipse at 100% 72%, var(--home-glow-teal), transparent 46%),
+        var(--background);
+    }
+    :root[data-theme="light"] main {
+      --home-glow-blue: #d7e8fb;
+      --home-glow-teal: #dceef0;
+    }
+    main:has(#tentang:target) > section:not(#tentang) { display: none; }
+    #tentang:not(:target) { display: none; }
+    main:has(#galeri:target) > section:not(#galeri) { display: none; }
+    #tentang, #galeri { padding-top: clamp(24px, 4vw, 56px); }
+    #galeri {
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(84, 150, 216, .22), transparent 60%),
+        radial-gradient(ellipse at 94% 80%, rgba(77, 117, 204, .14), transparent 55%),
+        linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 48px 48px,
+        linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 48px 48px,
+        var(--background);
+    }
+    :root[data-theme="light"] #galeri {
+      --gallery-grid-line: rgba(51, 101, 151, .08);
+      background:
+        linear-gradient(var(--gallery-grid-line) 1px, transparent 1px) 0 0 / 48px 48px,
+        linear-gradient(90deg, var(--gallery-grid-line) 1px, transparent 1px) 0 0 / 48px 48px,
+        radial-gradient(ellipse at 18% 0%, #fff 0%, transparent 62%),
+        linear-gradient(145deg, #f8fbff, #dceaf8);
+    }
+    #galeri:not(:target) { display: none; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--card-gap); }
+    .gallery-item { display: block; min-width: 0; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+    .gallery-item:hover { border-color: var(--accent); }
+    .gallery-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .gallery-item img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+    @media (prefers-reduced-motion: no-preference) {
+      .gallery-item {
+        animation: gallery-rise .65s ease-out, gallery-float 1.8s ease-in-out .65s infinite;
+        transition: transform .28s ease, box-shadow .28s ease;
+      }
+    }
+    @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+      .gallery-item:hover {
+        transform: perspective(800px) translateY(-6px) rotateX(7deg) rotateY(-7deg);
+        box-shadow: 0 16px 28px rgba(0, 0, 0, .28);
+      }
+    }
+    @keyframes gallery-rise {
+      from { transform: perspective(800px) translateY(14px) rotateX(14deg); }
+      to { transform: perspective(800px) translateY(0) rotateX(0); }
+    }
+    @keyframes gallery-float {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -7px; }
+    }
+    h2 { margin: 12px 0 0; font-size: clamp(1.8rem, 3.8vw, 2.8rem); line-height: 1.15; letter-spacing: -.04em; text-wrap: balance; }
+    .section-heading { display: flex; align-items: center; gap: 12px; margin: 0 0 32px; font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.2; text-wrap: pretty; }
+    .section-heading::before { flex-shrink: 0; width: 4px; height: .85em; border-radius: 2px; background: var(--accent); content: ""; }
+    .profile-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+      align-items: stretch;
+      gap: var(--card-gap);
+    }
+    .profile-copy { padding: clamp(24px, 3vw, 40px); border: 1px solid var(--line); background: linear-gradient(145deg, rgba(124, 180, 222, .07), transparent 45%), var(--surface); box-shadow: 0 16px 40px rgba(0, 0, 0, .06); color: var(--muted); font-size: .9375rem; line-height: 1.85; }
+    .profile-copy > p { margin-bottom: 20px; }
+    .profile-greeting { margin: 0 0 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line); color: var(--text); font-size: 1.15rem; line-height: 1.6; }
+    .profile-greeting span { color: var(--accent); }
+    .profile-photo { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 20% top; padding: 6px; border: 1px solid var(--line); background: var(--surface-raised); box-shadow: 0 16px 40px rgba(0, 0, 0, .12); }
+    .profile-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .cv-download { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(135deg, rgba(124, 180, 222, .14), rgba(124, 180, 222, .04)), var(--surface-raised); color: var(--muted); font: inherit; font-weight: 600; cursor: not-allowed; }
+    .cv-download svg { width: 18px; height: 18px; }
+    .cv-status { margin: 8px 0 0; font-size: .75rem; }
+    .profile-more { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-weight: 600; transition: color .2s ease, border-color .2s ease; }
+    .profile-more:hover { border-color: var(--accent); color: var(--accent); }
+    .profile-copy p:last-child { margin-bottom: 0; }
+    .profile-copy strong { color: var(--text); font-weight: 600; }
+    .academic-grid, .experience-grid, .certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--card-gap); }
+    .academic-grid { margin-top: var(--card-gap); }
+    .academic-card { display: flex; flex-direction: column; padding: clamp(24px, 3vw, 32px); border: 1px solid var(--line); background: linear-gradient(145deg, rgba(124, 180, 222, .08), transparent), var(--surface); }
+    .academic-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+    .academic-icon { width: 36px; height: 36px; color: var(--accent); }
+    .academic-logo { display: block; width: 56px; height: 72px; padding: 4px; border-radius: 8px; background: #fff; object-fit: contain; }
+    .academic-badge { padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-raised); color: var(--text); font-size: .7rem; font-weight: 700; text-transform: uppercase; }
+    .academic-label { margin: 0 0 10px; color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .academic-card h3 { margin: 0; color: var(--text); font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.5; letter-spacing: -.02em; }
+    .academic-score { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: auto; padding-top: 20px; border-top: 1px solid var(--line); }
+    .academic-score strong { font-size: 2.25rem; line-height: 1; letter-spacing: -.04em; }
+    .academic-score span { color: var(--accent); font-size: .72rem; font-weight: 700; text-transform: uppercase; }
+    .academic-score small { display: block; color: var(--muted); font-size: .7rem; }
+    .academic-top .academic-label { margin: 0; }
+    .academic-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: auto 0 0; padding: 24px 0 0; list-style: none; }
+    .academic-tags li { padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; color: var(--accent); font-size: .75rem; }
+    #tentang-saya { padding-bottom: 24px; }
+    #keahlian { padding-top: 24px; border-top: 0; }
+    .skills-panel { border: 1px solid var(--line); background: var(--surface); }
+    .skill-group { padding: 20px; }
+    .skill-group + .skill-group { border-top: 1px solid var(--line); }
+    .skill-group h3 { margin: 0 0 14px; color: var(--accent); font-size: .85rem; font-weight: 600; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .skill-tags li { max-width: 100%; padding: 4px 12px; border-radius: 999px; background: var(--surface-raised); color: var(--text); font-size: .8125rem; font-weight: 600; line-height: 1.5; }
+    .experience-card { position: relative; display: flex; flex-direction: column; min-width: 0; overflow: hidden; padding: 28px; border: 1px solid var(--line); background: radial-gradient(ellipse at top left, rgba(124, 180, 222, .12), transparent 70%), var(--surface); }
+    .experience-card::before { position: absolute; top: 28px; bottom: 28px; left: 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent); content: ""; }
+    .experience-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+    .experience-icon { display: grid; flex-shrink: 0; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-raised); color: var(--accent); }
+    .experience-icon svg { width: 24px; height: 24px; }
+    .experience-year { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-raised); color: var(--accent); font-size: .8rem; font-weight: 600; }
+    .experience-category { margin: 0 0 8px; color: var(--accent); font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .experience-card h3 { margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.5; letter-spacing: -.02em; }
+    .experience-institution { margin: 10px 0 0; color: var(--muted); font-size: .875rem; }
+    .experience-link { display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 44px; margin-top: 10px; color: var(--accent); font-size: .875rem; text-decoration: underline; text-underline-offset: 4px; }
+    .experience-link svg { flex-shrink: 0; width: 18px; height: 18px; }
+    .experience-link:hover { color: var(--text); }
+    .experience-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+    .experience-role { margin: auto 0 0; padding-top: 24px; color: var(--text); font-size: .9375rem; line-height: 1.6; }
+    .experience-role span { display: block; margin-bottom: 6px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .72rem; }
+    .education-heading { width: min(860px, 100%); margin-inline: auto; }
+    .education-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      width: min(860px, 100%);
+      margin: 0 auto;
+      padding: 0;
+      list-style: none;
+    }
+    .education-list::before {
+      position: absolute;
+      top: 36px;
+      bottom: 36px;
+      left: calc(50% - .5px);
+      width: 1px;
+      background: var(--line);
+      content: "";
+    }
+    .education-list li {
+      position: relative;
+      width: calc(50% - 28px);
+      min-height: 148px;
+      padding: 24px;
+      border: 1px solid rgba(124, 180, 222, .22);
+      background: linear-gradient(135deg, rgba(124, 180, 222, .05), transparent), var(--surface);
+    }
+    .education-list li:nth-child(even) { align-self: flex-end; }
+    .education-list li::before {
+      position: absolute;
+      top: 30px;
+      left: calc(100% + 22px);
+      width: 12px;
+      height: 12px;
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      background: var(--background);
+      transition: background .2s ease, box-shadow .2s ease;
+      content: "";
+    }
+    .education-list li.is-visible::before { background: var(--accent); box-shadow: 0 0 0 4px rgba(124, 180, 222, .16); }
+    .education-list li:nth-child(even)::before { left: auto; right: calc(100% + 22px); }
+    .education-number { display: block; margin-bottom: 12px; color: var(--muted); font-size: 1.6rem; font-weight: 700; line-height: 1; letter-spacing: -.05em; }
+    .education-list h3 {
+      margin: 0;
+      color: var(--accent);
+      font-size: 1.1rem;
+      font-weight: 750;
+      line-height: 1.4;
+      letter-spacing: -.02em;
+      text-transform: uppercase;
+    }
+    .education-school { margin: 10px 0 8px; color: var(--text); font-size: .95rem; font-weight: 500; }
+    .education-years { margin: 0; color: var(--muted); font-size: .8rem; }
+    .education-detail { margin: 8px 0; color: var(--muted); font-size: .85rem; }
+    .education-score { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--accent); font-size: .85rem; font-weight: 600; }
+    .certificates { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+    .certificate-card { display: block; min-width: 0; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+    .certificate-card:hover { border-color: var(--accent); }
+    .certificate-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .certificate-card img { display: block; width: 100%; height: auto; }
+    .certificate-caption { padding: 18px 20px; }
+    .certificate-caption h3 { margin: 0; color: var(--text); font-size: 1rem; line-height: 1.5; }
+    .site-footer { padding: 48px 0 20px; border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: .82rem; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; padding-bottom: 32px; }
+    .footer-brand { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); font-size: 2rem; font-weight: 700; letter-spacing: -.05em; }
+    .footer-brand span { color: var(--accent); }
+    .footer-name { margin: 12px 0 0; color: var(--text); font-size: .95rem; font-weight: 700; line-height: 1.6; }
+    .footer-heading { margin: 12px 0; color: var(--text); font-size: .85rem; font-weight: 700; }
+    .footer-menu { flex-direction: column; align-items: flex-start; }
+    .footer-bottom { padding-top: 20px; border-top: 1px solid var(--line); color: var(--accent); font-size: .75rem; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-links { display: flex; flex-wrap: wrap; column-gap: 22px; }
+
+    @media (max-width: 900px) {
+      .profile-grid { grid-template-columns: 1fr; }
+      .profile-photo { width: min(100%, 360px); height: auto; justify-self: center; }
+    }
+    @media (max-width: 760px) {
+      main { --card-radius: 16px; --card-gap: 20px; }
+      html { scroll-padding-top: 80px; }
+      .wrap { width: min(var(--max-width), calc(100% - 40px)); }
+      .nav { min-height: 76px; justify-content: center; }
+      .brand { display: none; }
+      .nav-controls { gap: 12px; }
+      .nav-links { gap: 2px; padding: 4px; font-size: .8125rem; }
+      .nav-links a { padding-inline: 12px; }
+      .hero {
+        padding: 56px 0;
+      }
+      h1 { font-size: clamp(1.9rem, 7.5vw, 3rem); line-height: 1.2; }
+      .section { padding: 44px 0; }
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .section-heading { gap: 10px; margin-bottom: 24px; }
+      .skill-group { padding: 16px; }
+      .skill-tags { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .skill-tags li { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 8px 10px; font-size: .75rem; text-align: center; }
+      .skill-tags li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 5px); }
+      .academic-grid, .experience-grid, .certificate-grid { grid-template-columns: 1fr; }
+      .experience-card { padding: 24px; }
+      .profile-photo { grid-row: 1; width: min(100%, 260px); }
+      .profile-copy { padding: 22px 20px; line-height: 1.8; }
+      .profile-greeting { margin-bottom: 20px; padding-bottom: 16px; font-size: 1.05rem; }
+      .profile-copy > p { margin-bottom: 18px; }
+      .profile-actions { gap: 10px; margin-top: 22px; padding-top: 20px; }
+      .cv-download, .profile-more { flex: 1 1 140px; padding-inline: 12px; }
+      .cv-status { text-align: center; }
+      .education-list { padding-left: 20px; gap: 64px; }
+      .education-list::before { top: 26px; bottom: 26px; left: 5px; }
+      .education-list li { width: 100%; min-height: 0; padding: 18px; }
+      .education-list li::before, .education-list li:nth-child(even)::before { top: 20px; left: -21px; right: auto; }
+      .education-number { margin-bottom: 10px; color: var(--accent); font-size: .85rem; letter-spacing: .08em; }
+      .education-list h3 { font-size: 1rem; line-height: 1.4; text-transform: none; }
+      .education-school { margin: 12px 0 8px; font-size: .9375rem; line-height: 1.6; font-weight: 600; }
+      .education-detail { font-size: .8125rem; line-height: 1.6; }
+      .education-years { display: inline-block; margin-top: 4px; padding: 4px 8px; border-radius: 6px; background: var(--surface-raised); font-size: .75rem; }
+      .education-score { margin-top: 14px; font-size: .8125rem; }
+      .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+      .footer-menu a { max-width: 100%; overflow-wrap: anywhere; }
+      .site-footer { padding-top: 36px; }
+      .footer-intro { grid-column: 1 / -1; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda">Portofolio<span aria-hidden="true">.</span></a>
+      <div class="nav-controls">
+        <div class="nav-links">
+          <a href="#beranda" aria-current="page">Home</a>
+          <a href="#tentang">About Me</a>
+          <a href="#galeri">Gallery</a>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode siang" title="Aktifkan mode siang">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-content wrap">
+        <h1 id="hero-title">
+          <span class="hero-name-first">Andi Fathurrachman</span>
+          <span class="hero-name-last">Al-Faizy.</span>
+          <span class="hero-name-degree">S.Sos</span>
+        </h1>
+        <address class="hero-contacts" aria-label="Media sosial dan kontak">
+          <a class="social-link" href="https://www.instagram.com/andifthur/" target="_blank" rel="noopener noreferrer" aria-label="Instagram andifthur (tab baru)" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="social-link" href="https://wa.me/6281242687823" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +62 812-4268-7823 (tab baru)" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.8a8.5 8.5 0 1 1 16.1-4.1Z"/><path d="m8.3 7.7 1.6 2.7-1.1 1a7.8 7.8 0 0 0 3.8 3.3l.9-1.3 2.8 1.3c-.4 2.7-3.1 2.1-5.8.4-2.6-1.7-4.8-5.5-2.2-7.4Z"/></svg>
+          </a>
+          <a class="social-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=andifathur099%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Kirim email ke andifathur099@gmail.com melalui Gmail (tab baru)" title="Kirim melalui Gmail: andifathur099@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </address>
+      </div>
+    </section>
+
+    <section class="section" id="tentang-saya" aria-labelledby="profile-title">
+      <div class="wrap">
+        <h2 class="section-heading" id="profile-title">Tentang Saya</h2>
+        <div class="profile-grid">
+          <div class="profile-copy">
+          <h3 class="profile-greeting">Hai, saya <span>Andi Fathurrachman Al-Faizy.</span></h3>
+          <p>Saya merupakan lulusan Sarjana Ilmu Komunikasi, konsentrasi Penyiaran Islam, dari Universitas Islam Negeri Alauddin Makassar dengan IPK 3,79 (Cumlaude) yang berhasil diselesaikan dalam 3 tahun 9 bulan. Selama masa studi, saya mengembangkan kompetensi di bidang komunikasi digital, pengelolaan media sosial, publikasi, dokumentasi, dan produksi konten kreatif melalui pengalaman kerja dan organisasi.</p>
+          <p>Pengalaman profesional saya meliputi peran sebagai Tim Media di Pondok Pesantren Tahfizhul Qur’an Al Imam Ashim Makassar, yang memiliki ribuan followers dengan tanggung jawab dalam mengelola media sosial dan memproduksi konten kreatif yang berkaitan dengan kegiatan, program, serta profil lembaga. Pengalaman ini membekali saya dengan kemampuan dalam merencanakan dan membuat konten, mendokumentasikan kegiatan dalam bentuk foto dan video, serta menyampaikan informasi secara menarik dan efektif kepada audiens melalui platform digital.</p>
+          <p>Di ranah organisasi, saya pernah dipercaya sebagai Koordinator Bidang Publikasi dan Dokumentasi Himpunan Mahasiswa Jurusan Komunikasi dan Penyiaran Islam UIN Alauddin Makassar, yang mengasah kemampuan dalam mengoordinasikan kegiatan publikasi, menyusun perencanaan konten, bekerja sama dalam tim, dan memastikan penyampaian informasi berjalan dengan baik.</p>
+          <p>Kombinasi latar belakang pendidikan, pengalaman kerja, dan organisasi tersebut membentuk kompetensi saya dalam pengelolaan media sosial, strategi komunikasi digital, content creation, dan digital branding untuk mendukung peningkatan keterlibatan audiens serta membangun citra positif suatu lembaga atau perusahaan.</p>
+          <div class="profile-actions">
+            <button class="cv-download" type="button" disabled aria-describedby="cv-status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v5h14v-5"/></svg>
+              Unduh CV
+            </button>
+            <a class="profile-more" href="#tentang" aria-label="Lihat lebih: riwayat pendidikan">Lihat lebih →</a>
+          </div>
+          <p class="cv-status" id="cv-status">CV belum tersedia.</p>
+          </div>
+          <img class="profile-photo" src="assets/foto1.jpeg" alt="Foto Andi Fathurrachman Al-Faizy" width="2624" height="3936" loading="lazy">
+        </div>
+        <div class="academic-grid">
+          <article class="academic-card" aria-labelledby="degree-title">
+            <div class="academic-top">
+              <!-- Sumber logo: https://sin.fst.uin-alauddin.ac.id/lambang-baru-uin-alauddin-makassar/ -->
+              <img class="academic-logo" src="assets/uin-alauddin-logo.jpg" alt="Logo UIN Alauddin Makassar" width="1248" height="1612" loading="lazy">
+              <span class="academic-badge">Lulus 2026</span>
+            </div>
+            <p class="academic-label">UIN Alauddin Makassar</p>
+            <h3 id="degree-title">S1 Komunikasi &amp; Penyiaran Islam</h3>
+            <div class="academic-score">
+              <strong>3,79</strong>
+              <span>Cumlaude<small>/ 4,00 IPK</small></span>
+            </div>
+          </article>
+          <article class="academic-card" aria-labelledby="final-project-title">
+            <div class="academic-top">
+              <p class="academic-label">Tugas Akhir</p>
+              <svg class="academic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8m-8 4h6"/></svg>
+            </div>
+            <h3 id="final-project-title">Strategi Komunikasi Pondok Pesantren Tahfizhul Qur'an Al Imam Ashim Makassar Dalam Mempertahankan Eksistensinya di Era Digital</h3>
+            <ul class="academic-tags" aria-label="Topik tugas akhir">
+              <li>Strategi komunikasi</li>
+              <li>Era digital</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keahlian" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 class="section-heading" id="skills-title">Keahlian</h2>
+        <div class="skills-panel">
+          <div class="skill-group">
+            <h3 id="hard-skills-title">Hard Skill</h3>
+            <ul class="skill-tags" role="list" aria-labelledby="hard-skills-title">
+              <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+              <li>Adobe Lightroom</li>
+              <li>VSCO</li>
+              <li>CapCut</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 id="soft-skills-title">Soft Skill</h3>
+            <ul class="skill-tags" role="list" aria-labelledby="soft-skills-title">
+              <li>Komunikasi</li>
+              <li>Kerja Tim</li>
+              <li>Disiplin</li>
+              <li>Creative Thinking</li>
+              <li>Social Media Management</li>
+              <li>Photography</li>
+              <li>Videography</li>
+              <li>Content Creation</li>
+              <li>Content Strategy</li>
+              <li>Digital Branding</li>
+              <li>Video &amp; Photo Editing</li>
+              <li>Graphic Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pengalaman-kerja" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 class="section-heading" id="work-title">Pengalaman Kerja</h2>
+        <div class="experience-grid">
+          <article class="experience-card" aria-labelledby="media-work-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="15" rx="2"/><path d="M8 6V3h8v3M3 11h18M10 11v3h4v-3"/></svg>
+              </span>
+              <span class="experience-year"><time datetime="2021-08">Agus 2021</time> &ndash; <time datetime="2025-09">Sep 2025</time></span>
+            </div>
+            <h3 id="media-work-title">Tim Media</h3>
+            <p class="experience-institution">PPTQ Al Imam Ashim Makassar</p>
+            <a class="experience-link" href="https://www.instagram.com/alimamashim.id/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @alimamashim.id (tab baru)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              @alimamashim.id
+            </a>
+          </article>
+          <article class="experience-card" aria-labelledby="graduation-work-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6 10 3h4l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4Z"/><circle cx="12" cy="13" r="4"/></svg>
+              </span>
+              <span class="experience-year"><time datetime="2025-05">Mei 2025</time> &ndash; Sekarang</span>
+            </div>
+            <p class="experience-category">Freelance</p>
+            <h3 id="graduation-work-title">Fotografer Wisuda</h3>
+          </article>
+          <article class="experience-card" aria-labelledby="film-work-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="12" height="14" rx="2"/><path d="m15 10 6-4v12l-6-4"/></svg>
+              </span>
+              <span class="experience-year"><time datetime="2024-09">Sep 2024</time> &ndash; <time datetime="2024-11">Nov 2024</time></span>
+            </div>
+            <p class="experience-category">Project</p>
+            <h3 id="film-work-title">Director of Photography Short Movie</h3>
+            <p class="experience-institution">Prismatica Production</p>
+            <a class="experience-link" href="https://youtu.be/OS_fkwZPUr0" target="_blank" rel="noopener noreferrer" aria-label="Tonton short movie Prismatica Production di YouTube (tab baru)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg>
+              YouTube
+            </a>
+          </article>
+          <article class="experience-card" aria-labelledby="bulletin-work-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h3v4H8zM14 11h2M14 15h2M8 18h8"/></svg>
+              </span>
+              <span class="experience-year"><time datetime="2023-01">Jan 2023</time> &ndash; <time datetime="2023-02">Feb 2023</time></span>
+            </div>
+            <p class="experience-category">Project</p>
+            <h3 id="bulletin-work-title">Fotografer Bulletin &ldquo;Soeara Moeda&rdquo;</h3>
+            <a class="experience-link" href="https://drive.google.com/file/d/1hVV5G39BX-6v3lHGx4ZIpqI3vwtJOO8n/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Lihat karya Bulletin Soeara Moeda di Google Drive (tab baru)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l6 11-4 7H6l-4-7L8 3Z"/><path d="m8 3 10 18M16 3 6 21M2 14h20"/></svg>
+              Google Drive
+            </a>
+          </article>
+          <article class="experience-card" aria-labelledby="adventure-work-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="12" height="14" rx="2"/><path d="m15 10 6-4v12l-6-4"/></svg>
+              </span>
+              <span class="experience-year"><time datetime="2024-09">Sep 2024</time> &ndash; <time datetime="2025-01">Jan 2025</time></span>
+            </div>
+            <p class="experience-category">Project</p>
+            <h3 id="adventure-work-title">Kameramen Program Adventure Show</h3>
+            <a class="experience-link" href="https://youtu.be/JFTl4kh2gG4" target="_blank" rel="noopener noreferrer" aria-label="Tonton Program Adventure Show di YouTube (tab baru)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3V9Z"/></svg>
+              YouTube
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pengalaman-organisasi" aria-labelledby="organization-title">
+      <div class="wrap">
+        <h2 class="section-heading" id="organization-title">Pengalaman Organisasi &amp; Komunitas</h2>
+        <div class="experience-grid">
+          <article class="experience-card" aria-labelledby="hmj-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5 9 5-9 5-9-5Zm4 3v5c3 3 7 3 10 0v-5M21 9v7"/></svg>
+              </span>
+              <time class="experience-year" datetime="2025">2025</time>
+            </div>
+            <p class="experience-category">Organisasi</p>
+            <h3 id="hmj-title">Himpunan Mahasiswa Jurusan Komunikasi dan Penyiaran Islam</h3>
+            <p class="experience-institution">UIN Alauddin Makassar</p>
+            <a class="experience-link" href="https://www.instagram.com/kpiuinam/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @kpiuinam (tab baru)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              @kpiuinam
+            </a>
+            <p class="experience-role"><span>Jabatan</span>Kepala Bidang Humas &amp; Advokasi</p>
+          </article>
+          <article class="experience-card" aria-labelledby="community-title">
+            <div class="experience-top">
+              <span class="experience-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 21v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M21 21v-2a6 6 0 0 0-3-5.2"/></svg>
+              </span>
+              <time class="experience-year" datetime="2024">2024</time>
+            </div>
+            <p class="experience-category">Komunitas</p>
+            <h3 id="community-title">Komunitas Volunteer Jejak Transisi</h3>
+            <a class="experience-link" href="https://www.instagram.com/jejaktransisi/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @jejaktransisi (tab baru)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              @jejaktransisi
+            </a>
+            <p class="experience-role"><span>Jabatan</span>Kepala Divisi Publikasi &amp; Dokumentasi</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang" aria-labelledby="education-title">
+      <div class="wrap">
+        <h2 class="section-heading education-heading" id="education-title">Riwayat Pendidikan</h2>
+        <ol class="education-list" role="list">
+          <li>
+            <span class="education-number" aria-hidden="true">01</span>
+            <h3>Universitas</h3>
+            <p class="education-school">UIN Alauddin Makassar</p>
+            <p class="education-detail">Sarjana Sosial, Komunikasi dan Penyiaran Islam</p>
+            <p class="education-years"><time datetime="2022">2022</time> - <time datetime="2026">2026</time></p>
+            <p class="education-score">IPK: 3,79 / 4,00</p>
+          </li>
+          <li>
+            <span class="education-number" aria-hidden="true">02</span>
+            <h3>Sekolah Menengah Atas</h3>
+            <p class="education-school">Madrasah Aliyah Tahfizhul Qur'an Al Imam Ashim</p>
+            <p class="education-detail">Makassar, Sulawesi Selatan</p>
+            <p class="education-years"><time datetime="2018">2018</time> - <time datetime="2021">2021</time></p>
+            <p class="education-score">Nilai: 81,62 / 100</p>
+          </li>
+          <li>
+            <span class="education-number" aria-hidden="true">03</span>
+            <h3>Sekolah Menengah Pertama</h3>
+            <p class="education-school">Madrasah Tsanawiyah Tahfizhul Qur'an Al Imam Ashim</p>
+            <p class="education-detail">Makassar, Sulawesi Selatan</p>
+            <p class="education-years"><time datetime="2015">2015</time> - <time datetime="2018">2018</time></p>
+            <p class="education-score">Nilai: 79,9 / 100</p>
+          </li>
+          <li>
+            <span class="education-number" aria-hidden="true">04</span>
+            <h3>Sekolah Dasar</h3>
+            <p class="education-school">SD Negeri 30 Maros</p>
+            <p class="education-detail">Maros, Sulawesi Selatan</p>
+            <p class="education-years"><time datetime="2009">2009</time> - <time datetime="2015">2015</time></p>
+            <p class="education-score">Nilai: 8,28 / 10</p>
+          </li>
+        </ol>
+        <section class="certificates" aria-labelledby="certificates-title">
+          <h2 class="section-heading" id="certificates-title">Sertifikat</h2>
+          <div class="certificate-grid">
+            <a class="certificate-card" href="assets/Sertifikat%20Workshop%20Broadcasting%20(ANDI%20FATURACHMAN%20AL%20FAIZY)_page-0001.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat Sertifikat Workshop Broadcasting ukuran penuh (tab baru)">
+              <img src="assets/Sertifikat%20Workshop%20Broadcasting%20(ANDI%20FATURACHMAN%20AL%20FAIZY)_page-0001.jpg" alt="Sertifikat peserta Workshop Broadcasting" loading="lazy">
+              <div class="certificate-caption">
+                <h3>Workshop Broadcasting</h3>
+              </div>
+            </a>
+            <a class="certificate-card" href="assets/Sertifikat%20TOEFL_page-0001.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat Sertifikat TOEFL Prediction Test ukuran penuh (tab baru)">
+              <img src="assets/Sertifikat%20TOEFL_page-0001.jpg" alt="Sertifikat TOEFL Prediction Test" loading="lazy">
+              <div class="certificate-caption">
+                <h3>TOEFL Prediction Test</h3>
+              </div>
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" id="galeri" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 class="section-heading" id="gallery-title">Gallery</h2>
+        <div class="gallery-grid">
+          <a class="gallery-item" href="assets/gambar1.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 1 (tab baru)"><img src="assets/gambar1.jpeg" alt="Foto galeri 1" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar2.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 2 (tab baru)"><img src="assets/gambar2.jpeg" alt="Foto galeri 2" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar3.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 3 (tab baru)"><img src="assets/gambar3.jpeg" alt="Foto galeri 3" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar4.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 4 (tab baru)"><img src="assets/gambar4.jpeg" alt="Foto galeri 4" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar5.png" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 5 (tab baru)"><img src="assets/gambar5.png" alt="Foto galeri 5" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar6.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 6 (tab baru)"><img src="assets/gambar6.jpeg" alt="Foto galeri 6" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar7.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 7 (tab baru)"><img src="assets/gambar7.jpeg" alt="Foto galeri 7" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar8.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 8 (tab baru)"><img src="assets/gambar8.jpeg" alt="Foto galeri 8" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar9.JPEG" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 9 (tab baru)"><img src="assets/gambar9.JPEG" alt="Foto galeri 9" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar10.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 10 (tab baru)"><img src="assets/gambar10.jpg" alt="Foto galeri 10" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar11.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 11 (tab baru)"><img src="assets/gambar11.jpg" alt="Foto galeri 11" loading="lazy"></a>
+          <a class="gallery-item" href="assets/gambar12.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 12 (tab baru)"><img src="assets/gambar12.jpg" alt="Foto galeri 12" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-intro">
+          <a class="footer-brand" href="#beranda">Porto<span>folio.</span></a>
+          <p class="footer-name">Andi Fathurrachman Al-Faizy, S.Sos</p>
+        </div>
+        <nav aria-label="Navigasi footer">
+          <h2 class="footer-heading">Jelajahi</h2>
+          <div class="footer-links footer-menu">
+            <a href="#beranda">Home</a>
+            <a href="#tentang">About Me</a>
+            <a href="#galeri">Gallery</a>
+          </div>
+        </nav>
+        <div>
+          <h2 class="footer-heading">Terhubung</h2>
+          <div class="footer-links footer-menu">
+            <a href="https://www.instagram.com/andifthur/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (tab baru)">Instagram</a>
+            <a href="https://wa.me/6281242687823" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (tab baru)">WhatsApp</a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=andifathur099%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Kirim email ke andifathur099@gmail.com melalui Gmail (tab baru)">andifathur099@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-inner footer-bottom">
+        <span>© <span id="year">2026</span> Andi Fathurrachman Al-Faizy. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function updateActiveNavigation() {
+      const activeHash = ["#tentang", "#galeri"].includes(location.hash) ? location.hash : "#beranda";
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        if (link.getAttribute("href") === activeHash) {
+          link.setAttribute("aria-current", "page");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+    }
+    updateActiveNavigation();
+    addEventListener("hashchange", updateActiveNavigation);
+
+    const educationObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      });
+    }, { rootMargin: "-100px 0px -20% 0px" });
+    document.querySelectorAll(".education-list li").forEach((card) => {
+      educationObserver.observe(card);
+    });
+
+    const themeToggle = document.getElementById("theme-toggle");
+    function updateThemeToggle() {
+      const label = document.documentElement.dataset.theme === "light"
+        ? "Aktifkan mode malam" : "Aktifkan mode siang";
+      themeToggle.setAttribute("aria-label", label);
+      themeToggle.title = label;
+    }
+    updateThemeToggle();
+    themeToggle.addEventListener("click", () => {
+      const theme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content =
+        theme === "light" ? "#f5f7fa" : "#0b0d12";
+      updateThemeToggle();
+      try {
+        localStorage.setItem("portfolio-theme", theme);
+      } catch (error) {
+        console.warn("Preferensi tema tidak dapat disimpan.", error);
+      }
+    });
+  </script>
+</body>
+</html>

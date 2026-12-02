@@ -234,7 +234,6 @@
     .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
     .gallery-item { display: block; min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
     .gallery-item:hover { border-color: var(--accent); }
-    .gallery-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     .gallery-item img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
     @media (prefers-reduced-motion: no-preference) {
       .gallery-item { animation: gallery-rise .65s ease-out; transition: transform .28s ease, box-shadow .28s ease; }
@@ -748,18 +747,18 @@
       <div class="wrap">
         <h2 class="gallery-heading" id="gallery-title">Gallery</h2>
         <div class="gallery-grid">
-          <a class="gallery-item" href="assets/gambar1.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 1 (tab baru)"><img src="assets/gambar1.jpeg" alt="Foto galeri 1" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar2.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 2 (tab baru)"><img src="assets/gambar2.jpeg" alt="Foto galeri 2" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar3.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 3 (tab baru)"><img src="assets/gambar3.jpeg" alt="Foto galeri 3" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar4.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 4 (tab baru)"><img src="assets/gambar4.jpeg" alt="Foto galeri 4" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar5.png" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 5 (tab baru)"><img src="assets/gambar5.png" alt="Foto galeri 5" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar6.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 6 (tab baru)"><img src="assets/gambar6.jpeg" alt="Foto galeri 6" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar7.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 7 (tab baru)"><img src="assets/gambar7.jpeg" alt="Foto galeri 7" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar8.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 8 (tab baru)"><img src="assets/gambar8.jpeg" alt="Foto galeri 8" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar9.JPEG" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 9 (tab baru)"><img src="assets/gambar9.JPEG" alt="Foto galeri 9" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar10.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 10 (tab baru)"><img src="assets/gambar10.jpg" alt="Foto galeri 10" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar11.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 11 (tab baru)"><img src="assets/gambar11.jpg" alt="Foto galeri 11" loading="lazy"></a>
-          <a class="gallery-item" href="assets/gambar12.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto galeri 12 (tab baru)"><img src="assets/gambar12.jpg" alt="Foto galeri 12" loading="lazy"></a>
+          <div class="gallery-item"><img src="assets/gambar1.jpeg" alt="Foto galeri 1" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar2.jpeg" alt="Foto galeri 2" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar3.jpeg" alt="Foto galeri 3" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar4.jpeg" alt="Foto galeri 4" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar5.png" alt="Foto galeri 5" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar6.jpeg" alt="Foto galeri 6" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar7.jpeg" alt="Foto galeri 7" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar8.jpeg" alt="Foto galeri 8" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar9.JPEG" alt="Foto galeri 9" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar10.jpg" alt="Foto galeri 10" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar11.jpg" alt="Foto galeri 11" loading="lazy"></div>
+          <div class="gallery-item"><img src="assets/gambar12.jpg" alt="Foto galeri 12" loading="lazy"></div>
         </div>
       </div>
     </section>

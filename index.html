@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b0d12">
   <meta name="description" content="Portofolio Andi Fathurrachman Al-Faizy, S.Sos — profil dan cara menghubungi.">
-  <title>Andi Fathurrachman Al-Faizy, S.Sos — Portofolio</title>
+  <title>AlFaizy</title>
   <script>
     try {
       const savedTheme = localStorage.getItem("portfolio-theme");
@@ -260,16 +260,15 @@
     }
     .profile-copy { padding: clamp(24px, 3vw, 40px); border: 1px solid var(--line); border-radius: 20px; background: linear-gradient(145deg, rgba(124, 180, 222, .07), transparent 45%), var(--surface); box-shadow: 0 16px 40px rgba(0, 0, 0, .06); color: var(--muted); font-size: .9375rem; line-height: 1.85; }
     .profile-copy > p { margin-bottom: 20px; }
-    .profile-copy > p:not(.cv-status) { text-align: justify; }
+    .profile-copy > p { text-align: justify; }
     .profile-greeting { margin: 0 0 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line); color: var(--text); font-size: 1.15rem; line-height: 1.6; }
     .profile-greeting span { color: var(--accent); }
     .profile-photo { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 20% top; padding: 6px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-raised); box-shadow: 0 16px 40px rgba(0, 0, 0, .12); }
     .profile-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
-    .cv-download { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(135deg, rgba(124, 180, 222, .14), rgba(124, 180, 222, .04)), var(--surface-raised); color: var(--muted); font: inherit; font-weight: 600; cursor: not-allowed; }
+    .cv-download { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(135deg, rgba(124, 180, 222, .14), rgba(124, 180, 222, .04)), var(--surface-raised); color: var(--text); font-weight: 600; transition: color .2s ease, border-color .2s ease; }
     .cv-download svg { width: 18px; height: 18px; }
-    .cv-status { margin: 8px 0 0; font-size: .75rem; }
     .profile-more { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-weight: 600; transition: color .2s ease, border-color .2s ease; }
-    .profile-more:hover { border-color: var(--accent); color: var(--accent); }
+    .cv-download:hover, .profile-more:hover { border-color: var(--accent); color: var(--accent); }
     .profile-copy p:last-child { margin-bottom: 0; }
     .profile-copy strong { color: var(--text); font-weight: 600; }
     .academic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 32px; }
@@ -427,7 +426,6 @@
       .profile-copy > p { margin-bottom: 18px; }
       .profile-actions { gap: 10px; margin-top: 22px; padding-top: 20px; }
       .cv-download, .profile-more { flex: 1 1 140px; padding-inline: 12px; }
-      .cv-status { text-align: center; }
       .education-heading { margin-bottom: 24px; font-size: 1.8rem; }
       .education-list { padding-left: 20px; gap: 16px; }
       .education-list::before { top: 26px; bottom: 26px; left: 5px; }
@@ -500,13 +498,12 @@
           <p>Di ranah organisasi, saya pernah dipercaya sebagai Koordinator Bidang Publikasi dan Dokumentasi Himpunan Mahasiswa Jurusan Komunikasi dan Penyiaran Islam UIN Alauddin Makassar, yang mengasah kemampuan dalam mengoordinasikan kegiatan publikasi, menyusun perencanaan konten, bekerja sama dalam tim, dan memastikan penyampaian informasi berjalan dengan baik.</p>
           <p>Kombinasi latar belakang pendidikan, pengalaman kerja, dan organisasi tersebut membentuk kompetensi saya dalam pengelolaan media sosial, strategi komunikasi digital, content creation, dan digital branding untuk mendukung peningkatan keterlibatan audiens serta membangun citra positif suatu lembaga atau perusahaan.</p>
           <div class="profile-actions">
-            <button class="cv-download" type="button" disabled aria-describedby="cv-status">
+            <a class="cv-download" href="assets/CV-AndiFathurrachmanAlFaizy.pdf" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v5h14v-5"/></svg>
               Unduh CV
-            </button>
+            </a>
             <a class="profile-more" href="#tentang" aria-label="Lihat lebih: riwayat pendidikan">Lihat lebih →</a>
           </div>
-          <p class="cv-status" id="cv-status">CV belum tersedia.</p>
           </div>
           <img class="profile-photo" src="assets/foto1.jpeg" alt="Foto Andi Fathurrachman Al-Faizy" width="2624" height="3936" loading="lazy">
         </div>

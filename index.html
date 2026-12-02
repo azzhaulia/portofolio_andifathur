@@ -244,9 +244,16 @@
         box-shadow: 0 16px 28px rgba(0, 0, 0, .28);
       }
     }
+    @media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+      .gallery-item { animation: gallery-rise .65s ease-out, gallery-float 2.8s ease-in-out .65s infinite; }
+    }
     @keyframes gallery-rise {
       from { transform: perspective(800px) translateY(14px) rotateX(14deg); }
       to { transform: perspective(800px) translateY(0) rotateX(0); }
+    }
+    @keyframes gallery-float {
+      0%, 100% { transform: perspective(650px) translateY(0) rotateX(0) rotateY(0); }
+      50% { transform: perspective(650px) translateY(-7px) rotateX(8deg) rotateY(-5deg); }
     }
     h2 { margin: 12px 0 0; font-size: clamp(1.8rem, 3.8vw, 2.8rem); line-height: 1.15; letter-spacing: -.04em; text-wrap: balance; }
     .profile-heading { display: flex; align-items: center; gap: 14px; margin: 0 0 32px; font-size: clamp(1.8rem, 3vw, 2.25rem); text-transform: uppercase; }
